@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavor House | Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#" class="logo">
+        <i class="fa-solid fa-utensils"></i> Flavor<span>House.</span>
+    </a>
+
+    <nav id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="cart-btn" id="cartButton">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cartCount">0</span>
+        </button>
+
+        <button class="login-btn" id="openAuth">Login</button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">WELCOME TO FLAVOR HOUSE</p>
+        <h1>Enjoy Delicious <span>Food</span> Every Day.</h1>
+        <p>
+            Fresh ingredients, delicious recipes and unforgettable
+            dining experiences. Taste the happiness in every bite.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#menu" class="primary-btn">Explore Menu</a>
+            <a href="#reservation" class="secondary-btn">Book A Table</a>
+        </div>
+
+        <div class="hero-info">
+            <div><strong>4.9/5</strong><small>Customer Rating</small></div>
+            <div><strong>Fresh</strong><small>Quality Food</small></div>
+            <div><strong>100%</strong><small>Love & Taste</small></div>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900" alt="Delicious restaurant food">
+        <div class="floating-card">
+            <i class="fa-solid fa-star"></i>
+            <div><strong>Best Taste</strong><small>Made with love</small></div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900" alt="Restaurant interior">
+    </div>
+
+    <div class="about-content">
+        <p class="tagline">ABOUT OUR RESTAURANT</p>
+        <h2>We Serve The Best Food In Town</h2>
+        <p>
+            At Flavor House, we believe good food brings people
+            together. Our chefs prepare every meal using fresh
+            ingredients and carefully selected recipes.
+        </p>
+        <p>
+            Enjoy great food, friendly service and a wonderful
+            dining experience with us.
+        </p>
+        <a href="#menu" class="primary-btn">Discover More</a>
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section section" id="menu">
+    <div class="section-heading">
+        <p class="tagline">OUR SPECIAL MENU</p>
+        <h2>Explore Our Delicious Food</h2>
+        <p>Choose your favourite food from our menu.</p>
+    </div>
+
+    <div class="menu-tools">
+        <div class="search-box">
+            <i class="fa-solid fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search your favourite food...">
+        </div>
+
+        <div class="categories" id="categories">
+            <button class="category-btn active" data-category="All">All</button>
+            <button class="category-btn" data-category="Pizza">Pizza</button>
+            <button class="category-btn" data-category="Burger">Burger</button>
+            <button class="category-btn" data-category="Pasta">Pasta</button>
+            <button class="category-btn" data-category="Drinks">Drinks</button>
+        </div>
+    </div>
+
+    <div class="food-grid" id="foodGrid"></div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation section" id="reservation">
+    <div class="reservation-content">
+        <p class="tagline">BOOK YOUR TABLE</p>
+        <h2>Make A Reservation</h2>
+        <p>Plan your perfect dining experience with us.</p>
+    </div>
+
+    <form id="reservationForm" class="reservation-form">
+        <input type="text" id="guestName" placeholder="Your Name" required>
+        <input type="email" id="guestEmail" placeholder="Your Email" required>
+        <input type="tel" id="guestPhone" placeholder="Phone Number" required>
+        <input type="date" id="bookingDate" required>
+        <input type="time" id="bookingTime" required>
+
+        <select id="guestCount" required>
+            <option value="">Number of Guests</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 People</option>
+            <option value="3">3 People</option>
+            <option value="4">4 People</option>
+            <option value="5">5 People</option>
+            <option value="6">6 People</option>
+        </select>
+
+        <button type="submit" class="primary-btn full-btn">
+            Book My Table
+        </button>
+    </form>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+    <div class="section-heading">
+        <p class="tagline">GET IN TOUCH</p>
+        <h2>Contact Us</h2>
+    </div>
+
+    <div class="contact-grid">
+        <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Our Location</h3>
+            <p>Kolkata, West Bengal, India</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Phone Number</h3>
+            <p>+91 9330597864</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email Address</h3>
+            <p>sayanpanigrahi02@gmail.com</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <a href="#" class="logo">Flavor<span>House.</span></a>
+    <p>Good food. Good mood. Great memories.</p>
+
+    <div class="social-links">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+
+    <p class="copyright">© 2026 Sayan Panigrahi. All Rights Reserved.</p>
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-panel" id="cartPanel">
+    <div class="panel-header">
+        <h2>Your Cart</h2>
+        <button id="closeCart" class="icon-btn" aria-label="Close cart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+        <p class="empty-cart">Your cart is empty.</p>
+    </div>
+
+    <div class="cart-total">
+        <h3>Total: <span id="cartTotal">₹0</span></h3>
+        <button id="checkoutBtn" class="primary-btn full-btn">Place Order</button>
+    </div>
+</aside>
+
+<!-- LOGIN / SIGNUP MODAL -->
+<div class="modal" id="authModal">
+    <div class="modal-box">
+        <button class="modal-close" id="closeAuth" aria-label="Close login">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2 id="authTitle">Welcome Back!</h2>
+        <p id="authSubtitle">Login to your account</p>
+
+        <form id="authForm">
+            <input type="text" id="authName" placeholder="Your Name" hidden>
+            <input type="email" id="authEmail" placeholder="Email Address" required>
+            <input type="password" id="authPassword" placeholder="Password" required minlength="6">
+            <button type="submit" class="primary-btn full-btn" id="authSubmit">Login</button>
+        </form>
+
+        <p class="switch-auth">
+            <span id="switchText">Don't have an account?</span>
+            <button id="switchAuth">Sign Up</button>
+        </p>
+    </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
